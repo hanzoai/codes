@@ -29,7 +29,7 @@ on:
     paths:
       - 'public/**'
       - 'bin/gates'
-      - '.github/workflows/deploy.yml'
+      - '.hanzo/workflows/deploy.yml'
   workflow_dispatch:
 
 concurrency:
@@ -43,7 +43,7 @@ concurrency:
 
 jobs:
   site:
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
